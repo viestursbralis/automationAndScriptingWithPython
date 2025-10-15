@@ -1,0 +1,2 @@
+# automationAndScriptingWithPython
+Coursera exam project
